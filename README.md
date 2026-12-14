@@ -35,14 +35,8 @@ cp server/.env.example server/.env
 cp client/.env.example client/.env
 ```
 
-В `server/.env` укажите данные PostgreSQL и `PORT=3000`, в `client/.env`
-оставьте `PORT=80`. Для доступа по IP добавьте адрес в `CLIENT_ORIGIN`.
-
-Разрешение порта 80:
-
-```bash
-sudo setcap cap_net_bind_service=+ep "$(readlink -f "$(command -v node)")"
-```
+В `server/.env` укажите данные PostgreSQL и `PORT=3000`; 
+в `client/.env` оставьте `PORT=80`.
 
 ## Запуск
 
