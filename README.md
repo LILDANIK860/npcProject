@@ -3,6 +3,8 @@
 Dashboard для управления проектами и задачами: React, Node.js/Express,
 PostgreSQL.
 
+![](projectHub.png)
+
 - Клиент: http://localhost/ (порт 80)
 - API: http://localhost:3000/api
 - API через прокси клиента: http://localhost/api
