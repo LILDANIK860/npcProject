@@ -1,0 +1,15 @@
+{
+  "name": "project-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dashboard для управления проектами и задачами: React + Node.js + PostgreSQL",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n API,WEB -c blue,green \"npm run dev --prefix server\" \"npm start --prefix client\"",
+    "start": "npm start --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
